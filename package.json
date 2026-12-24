@@ -1,0 +1,42 @@
+{
+  "name": "visit-time-fit",
+  "version": "0.1.0",
+  "description": "Find places you can still reach and finish visiting before closing.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/takumi-dev/visit-time-fit.git"
+  },
+  "keywords": [
+    "scheduling",
+    "opening-hours",
+    "typescript",
+    "travel"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.ja.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node tool/demo.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm run build",
+    "prepare": "npm run build",
+    "check:examples": "tsc --strict --noEmit --module nodenext --target es2020 example/main.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  },
+  "homepage": "https://takumi-dev.github.io/visit-time-fit/"
+}
