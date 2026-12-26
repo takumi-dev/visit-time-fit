@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="350" viewBox="0 0 840 350" xml:lang="en">
+  <title>Civic hall · Two departure times</title>
+  <desc>Leave at 16:20 and arrive ten minutes after last entry. Leave at 16:05 and arrive at 16:25, wait five minutes and finish at 16:45.</desc>
+  <rect width="840" height="350" rx="20" fill="#f5f8fc"/>
+  <g font-family="system-ui, 'Hiragino Sans', 'Noto Sans JP', sans-serif" font-weight="600" font-size="19" fill="#1c304c">
+    <g transform="translate(26 20)" fill="none" stroke="#1659ad" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+      <path d="M0 10 16 1l16 9ZM5 15v11m7-11v11m8-11v11m7-11v11M1 31h30"/>
+    </g>
+    <text x="72" y="45" font-size="26" font-weight="700">Civic hall</text>
+    <rect x="268" y="27" width="18" height="18" rx="5" fill="#1659ad"/>
+    <text x="297" y="43">Travel 20 min</text>
+    <rect x="454" y="27" width="18" height="18" rx="5" fill="#f2b449"/>
+    <text x="483" y="43">Wait 5 min</text>
+    <rect x="630" y="27" width="18" height="18" rx="5" fill="#04786a"/>
+    <text x="659" y="43">Service 15 min</text>
+    <path d="M24 69H816M24 231H816" stroke="#d9e1eb" stroke-width="2"/>
+    <g text-anchor="middle">
+      <text x="460" y="102" fill="#aa3928">Last entry 16:30</text>
+      <text x="760" y="102">Close 17:00</text>
+      <path d="M160 166H760M160 280H760" fill="none" stroke="#d7dfeb" stroke-width="4"/>
+      <path d="M760 116V317" stroke="#6a809b" stroke-width="2.5"/>
+      <path d="M460 116V300" stroke="#bc4937" stroke-width="2.5" stroke-dasharray="6 5"/>
+      <g font-size="22" font-weight="700">
+        <text x="92" y="155">Leave 16:20</text>
+        <text x="92" y="269">Leave 16:05</text>
+      </g>
+      <rect x="24" y="167" width="136" height="36" rx="18" fill="#ffe4de"/>
+      <text x="92" y="192" fill="#a02c20">10 min late</text>
+      <rect x="24" y="281" width="136" height="36" rx="18" fill="#d4f3eb"/>
+      <text x="92" y="306" fill="#006157">On time</text>
+      <rect x="360" y="150" width="200" height="32" rx="6" fill="#1659ad"/>
+      <circle cx="560" cy="166" r="13" fill="#b23624" stroke="white" stroke-width="3"/>
+      <path d="m556 162 8 8m0-8-8 8" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="360" y="211">16:20</text>
+      <text x="560" y="211" fill="#a02c20">Arrive 16:40</text>
+      <path d="M216 264H410V296H216Q210 296 210 290V270Q210 264 216 264" fill="#1659ad"/>
+      <rect x="410" y="264" width="50" height="32" fill="#f2b449"/>
+      <path d="M460 264H604Q610 264 610 270V290Q610 296 604 296H460Z" fill="#04786a"/>
+      <circle cx="610" cy="280" r="13" fill="#04786a" stroke="white" stroke-width="3"/>
+      <path d="m605 280 4 4 7-8" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="210" y="325">16:05</text>
+      <text x="410" y="325">Arrive 16:25</text>
+      <text x="610" y="325" fill="#006157">Finish 16:45</text>
+    </g>
+  </g>
+</svg>
